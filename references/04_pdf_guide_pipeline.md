@@ -17,6 +17,7 @@ Multi-page technical guides produced in monolithic generators couple content, la
 4.  Instantiate archetypes page-by-page; place callouts; fill asset slots via Higgsfield only where an image earns its space (diagrams, examples — not decoration).
 5.  Run the contrast gate on the rendered token pairs (headers-on-band, body-on-page) per `../../kirby-accessible-contrast/SKILL.md`.
 6.  Export direct vector PDF; verify text is selectable and page count matches the archetype manifest.
+7.  **SEO/AEO Dual-Format Export Gate (`kb_get("seo.links.pdf_and_entity_seeding")`):** Publish the companion commercial facts/summary in SSR HTML first (`>90%` AI citations are HTML). Confirm exported PDF text is selectable vector copy (never flattened/scanned, which breaks Google PDF-to-HTML extraction), embed clickable canonical SSOT URLs, and deploy the hosted PDF with HTTP `Link: <https://domain/target/>; rel="canonical"` (via Cloudflare Worker/`_headers`) or `X-Robots-Tag: noindex` per `../../kirby-technical-aeo/SKILL.md` Phase 4 to prevent SERP cannibalization.
 
 ### **4.4 Batch Variants**
 Because pages are frames and brands are tokens: the same guide re-skins per brand line by swapping the token set (Tri-Part Part 2), and re-formats between screen (16:9) and print (A4) via archetype masters. One content source, many branded artifacts — the consistency mechanism is structural, not discipline.

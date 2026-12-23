@@ -21,3 +21,7 @@ This skill deploys Tri-Part AI Design Systems and orchestrates DOM-native canvas
 ## When NOT to Use
 - Pure image generation with no layered layout requirements — use a generative tool directly.
 - Contrast auditing as a standalone task — that is `../../kirby-accessible-contrast/SKILL.md`'s skill; this system only consumes its verdicts pre-render.
+
+## Canonical `agent-kb` Ground Truth
+- `kb_get("seo.links.pdf_and_entity_seeding")` — Dual-format PDF SEO/AEO export hygiene (selectable vector text, clickable SSOT links, SSR HTML first, HTTP `Link: <https://domain/target/>; rel="canonical"` or `X-Robots-Tag: noindex`).
+- `kb_get("yt.thumb.specs_and_testing")` & `kb_get("yt.strategy.dec2026_features_and_posts")` — `>=1280x720` anti-480p downscale rule, Dynamic Thumbnails Slot-1 search/TV invariant, and flagship Test & Compare lock.

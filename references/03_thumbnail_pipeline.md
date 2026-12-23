@@ -19,6 +19,7 @@ A high-CTR thumbnail is three independent layers, each editable in isolation:
 *   Variant testing swaps exactly one layer at a time (background first — cheapest signal; then subject; type last). Because layers are isolated, a losing variant costs one slot fill, not a rebuild.
 *   Keep a per-channel scoreboard in the wiki: thumbnail composition → CTR, so Part 1 accumulates taste data.
 *   Banned moves: text the viewer cannot read at 120px wide; subject + type sharing a zone; shader backgrounds that fight the subject's edge contrast.
+*   **YouTube Dynamic Thumbnails vs. Test & Compare (`kb_get("yt.strategy.dec2026_features_and_posts")`, `kb_get("yt.thumb.specs_and_testing")`):** Export every variant at `>=1280×720` (`<2MB` sRGB; any variant `<720p` downscales all variants to `480p`). For flagship uploads, use **Test & Compare** (never edit mid-test; swap early only if `>2` ranks below target + packaging confirmed). When using **Dynamic Thumbnails**, remember Home/Watch Next primary-language routing only—**Search and TV always display Thumbnail Slot 1**, so make Slot 1 your strongest cold-viewer universal frame.
 
 ### **3.4 Handoff to kirby-yt-faceless-formula**
 The faceless-formula skill owns video production end-to-end; this pipeline is its thumbnail station. When operating under `../../kirby-yt-faceless-formula/SKILL.md`, execute this module as `05_thumbnails_mcp_canvas.md` there directs.
